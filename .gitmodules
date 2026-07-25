@@ -1,0 +1,6 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/WebArtistryBAID/helium.git
+[submodule "classifier"]
+	path = classifier
+	url = https://github.com/WebArtistryBAID/decorative-image-classifier.git

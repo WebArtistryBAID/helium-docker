@@ -1,0 +1,6 @@
+.env
+db-data
+uploads
+.DS_Store
+.idea
+*.iml
